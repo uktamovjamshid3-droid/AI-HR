@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.data/
+.eve/
+test-results/
+playwright-report/
+artifacts/
+*.log
+.output/
+.vercel/
+coverage/
